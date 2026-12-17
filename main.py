@@ -1,6 +1,7 @@
 """Midnight pantry rescue noodles for a make.fun bounty.
 
 Peanut-chilli sauce built in the eating bowl, glossy from noodle water.
+Revised: ratios up front, pro tip explains the emulsion.
 """
 import os
 
